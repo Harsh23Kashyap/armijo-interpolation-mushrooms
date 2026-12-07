@@ -1,0 +1,95 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "study141-prefs"
+ ],
+ "steps": [
+  {
+   "name": "select seed 2",
+   "actions": [
+    {
+     "click": "[data-seed='2']"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#sheet",
+      "Seed 2: evidence"
+     ]
+    },
+    {
+     "text": [
+      "#sheet",
+      "3.619"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "compare with seed 1",
+   "actions": [
+    {
+     "select": [
+      "#compare",
+      "1"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#compare-out",
+      "Seed 1"
+     ]
+    },
+    {
+     "text": [
+      "#compare-out",
+      "3.594"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open limits",
+   "actions": [
+    {
+     "click": "details:nth-of-type(3) summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details[open] p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "minTabStops": 8
+}

@@ -1,0 +1,9 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "seconds": 13.4,
+ "outputs": [
+  "results/extension/output.json",
+  "results/extension/progress.jsonl"
+ ]
+}

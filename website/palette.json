@@ -1,0 +1,148 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on bg",
+   "fg": "#1e1b16",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light sec on bg",
+   "fg": "#4d473d",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on bg",
+   "fg": "#5f584c",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light acct on bg",
+   "fg": "#006a32",
+   "bg": "#f6f3ec",
+   "kind": "text"
+  },
+  {
+   "name": "light acc on bg",
+   "fg": "#009848",
+   "bg": "#f6f3ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light sec on bg",
+   "fg": "#4d473d",
+   "bg": "#f6f3ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on raised",
+   "fg": "#1e1b16",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light sec on raised",
+   "fg": "#4d473d",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on raised",
+   "fg": "#5f584c",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light acct on raised",
+   "fg": "#006a32",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "light acc on raised",
+   "fg": "#009848",
+   "bg": "#fffdf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light sec on raised",
+   "fg": "#4d473d",
+   "bg": "#fffdf8",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on bg",
+   "fg": "#eee9df",
+   "bg": "#17140f",
+   "kind": "text"
+  },
+  {
+   "name": "dark sec on bg",
+   "fg": "#c4bcad",
+   "bg": "#17140f",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on bg",
+   "fg": "#b0a898",
+   "bg": "#17140f",
+   "kind": "text"
+  },
+  {
+   "name": "dark acct on bg",
+   "fg": "#6fd88f",
+   "bg": "#17140f",
+   "kind": "text"
+  },
+  {
+   "name": "dark acc on bg",
+   "fg": "#2bb85e",
+   "bg": "#17140f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark sec on bg",
+   "fg": "#c4bcad",
+   "bg": "#17140f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on raised",
+   "fg": "#eee9df",
+   "bg": "#211d17",
+   "kind": "text"
+  },
+  {
+   "name": "dark sec on raised",
+   "fg": "#c4bcad",
+   "bg": "#211d17",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#b0a898",
+   "bg": "#211d17",
+   "kind": "text"
+  },
+  {
+   "name": "dark acct on raised",
+   "fg": "#6fd88f",
+   "bg": "#211d17",
+   "kind": "text"
+  },
+  {
+   "name": "dark acc on raised",
+   "fg": "#2bb85e",
+   "bg": "#211d17",
+   "kind": "ui"
+  },
+  {
+   "name": "dark sec on raised",
+   "fg": "#c4bcad",
+   "bg": "#211d17",
+   "kind": "ui"
+  }
+ ]
+}

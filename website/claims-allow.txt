@@ -1,0 +1,11 @@
+# Structural numbers: paper year, experiment setup constants and line search constants, not results.
+2019
+1905.09997
+0.5
+100
+35
+6,499
+6499
+0.9
+0.1
+404

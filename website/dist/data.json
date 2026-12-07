@@ -1,0 +1,242 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 3 of 3 evaluation seeds, adding an L2 term of lambda = 1e-6 cut the SGD + Armijo advantage over default Adam by at least 1 decade, the target set before the run.",
+   "display_values": [
+    "3 of 3",
+    "1e-6",
+    "1"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "D per seed: 3.600, 3.594, 3.619 decades. Mean 3.605, SD 0.013, minimum 3.594.",
+   "display_values": [
+    "3.600",
+    "3.594",
+    "3.619",
+    "3.605",
+    "0.013"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In the interpolating control (lambda 0), the SGD + Armijo gap is 1.64e-5 and the Adam gap is 0.512 on 3 of 3 seeds, an advantage of 4.495 decades.",
+   "display_values": [
+    "0",
+    "1.64e-5",
+    "0.512",
+    "3 of 3",
+    "4.495"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "At lambda 1e-6 the SGD + Armijo gap is 0.0577 to 0.0612 against 0.459 for Adam, an advantage of 0.875 to 0.900 decades, so SGD + Armijo still ends about 7.5 to 7.9 times closer to f*.",
+   "display_values": [
+    "1e-6",
+    "0.0577",
+    "0.0612",
+    "0.459",
+    "0.875",
+    "0.900",
+    "7.5",
+    "7.9"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Training accuracy is 1.0 for all 12 runs.",
+   "display_values": [
+    "1.0",
+    "12"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The squared mini-batch gradient norm at the final SGD + Armijo iterate is 5.4e5 to 6.2e5 times larger at lambda 1e-6 than at lambda 0, and the mean accepted step falls from 1.03e5 to 5,959 to 6,018.",
+   "display_values": [
+    "5.4e5",
+    "6.2e5",
+    "1e-6",
+    "0",
+    "1.03e5",
+    "5,959",
+    "6,018"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "f*(1e-6) = 0.05377 after 22 solver iterations, final squared gradient norm 2.5e-13.",
+   "display_values": [
+    "1e-6",
+    "0.05377",
+    "22",
+    "2.5e-13"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator passed 69 of 69 checks and rejected 5 of 5 deliberate corruptions.",
+   "display_values": [
+    "69 of 69",
+    "5 of 5"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun matched 63 of 63 compared fields, with a maximum absolute D difference of 0.0.",
+   "display_values": [
+    "63 of 63",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Our baseline matched the paper's ordering on 3 of 3 development seeds only after removing the step cap at 1: SGD + Armijo 1.64e-5 against Adam 0.512.",
+   "display_values": [
+    "3 of 3",
+    "1",
+    "1.64e-5",
+    "0.512"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "With the step capped at 1, SGD + Armijo ended at 0.580 against Adam's 0.512 on 3 of 3 development seeds.",
+   "display_values": [
+    "1",
+    "0.580",
+    "0.512",
+    "3 of 3"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Ideas 2 to 5, other Figure 3 methods, other datasets, other lambda values and the reference PyTorch code are not run.",
+   "display_values": [
+    "2",
+    "5",
+    "3"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Per evaluation seed (0, 1, 2) at lambda 1e-6: SGD + Armijo gap 0.0586, 0.0577, 0.0612; advantage over Adam 0.894, 0.900, 0.875 decades; mean accepted step 5,977, 6,018, 5,959; squared mini-batch gradient norm ratio against lambda 0 of 6.23e5, 5.68e5, 5.36e5.",
+   "display_values": [
+    "0",
+    "1",
+    "2",
+    "1e-6",
+    "0.0586",
+    "0.0577",
+    "0.0612",
+    "0.894",
+    "0.900",
+    "0.875",
+    "5,977",
+    "6,018",
+    "5,959",
+    "6.23e5",
+    "5.68e5",
+    "5.36e5"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "shown": {
+    "seed": "0",
+    "gap_armijo_0": "1.64e-5",
+    "gap_adam_0": "0.512",
+    "adv_0": "4.495",
+    "gap_armijo_1": "0.0586",
+    "gap_adam_1": "0.459",
+    "adv_1": "0.894",
+    "step_1": "5,977",
+    "noise_ratio": "6.23e5",
+    "D": "3.600"
+   },
+   "raw": {
+    "log_gap_armijo_0": -4.785126074714091,
+    "log_gap_adam_0": -0.29051148487379697,
+    "log_gap_armijo_1": -1.2324363880939717,
+    "log_gap_adam_1": -0.3380344172664745,
+    "D": 3.600212619012797
+   },
+   "evidence": [
+    "results/extension/output.json#/rows/0/0.0",
+    "results/extension/output.json#/rows/0/1e-06"
+   ]
+  },
+  {
+   "shown": {
+    "seed": "1",
+    "gap_armijo_0": "1.64e-5",
+    "gap_adam_0": "0.512",
+    "adv_0": "4.495",
+    "gap_armijo_1": "0.0577",
+    "gap_adam_1": "0.459",
+    "adv_1": "0.900",
+    "step_1": "6,018",
+    "noise_ratio": "5.68e5",
+    "D": "3.594"
+   },
+   "raw": {
+    "log_gap_armijo_0": -4.7851795559304335,
+    "log_gap_adam_0": -0.2905585425885534,
+    "log_gap_armijo_1": -1.238585251478443,
+    "log_gap_adam_1": -0.3380860325086264,
+    "D": 3.5941217943720636
+   },
+   "evidence": [
+    "results/extension/output.json#/rows/1/0.0",
+    "results/extension/output.json#/rows/1/1e-06"
+   ]
+  },
+  {
+   "shown": {
+    "seed": "2",
+    "gap_armijo_0": "1.64e-5",
+    "gap_adam_0": "0.512",
+    "adv_0": "4.495",
+    "gap_armijo_1": "0.0612",
+    "gap_adam_1": "0.459",
+    "adv_1": "0.875",
+    "step_1": "5,959",
+    "noise_ratio": "5.36e5",
+    "D": "3.619"
+   },
+   "raw": {
+    "log_gap_armijo_0": -4.785137630031885,
+    "log_gap_adam_0": -0.2905318512107522,
+    "log_gap_armijo_1": -1.213200274204107,
+    "log_gap_adam_1": -0.3380569534062527,
+    "D": 3.6194624580232784
+   },
+   "evidence": [
+    "results/extension/output.json#/rows/2/0.0",
+    "results/extension/output.json#/rows/2/1e-06"
+   ]
+  }
+ ],
+ "target_decades": 1.0,
+ "sources": {
+  "output": {
+   "path": "results/extension/output.json",
+   "sha256": "2d544499476e642d4ba4795adf5881e071b661b6088825250f97b3986cb9e51e"
+  },
+  "validation": {
+   "path": "results/extension-validation.json",
+   "sha256": "ef6e746bc610ad235dfae5a554326d34c13bb5c984a361cf017da256b7166781"
+  },
+  "rerun": {
+   "path": "results/rerun.json",
+   "sha256": "f56594f04fe01fa44b736c1e5f885adf0ecae3168ac6ec837cae15108879fad1"
+  }
+ },
+ "data_sha256": "b5f1cc2f8399240f51471afef703e33fd31939de46fd2bbef2518974f8813ebb"
+}

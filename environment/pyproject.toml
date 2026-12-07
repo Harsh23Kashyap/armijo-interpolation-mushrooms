@@ -1,0 +1,5 @@
+[project]
+name = "sls-kernel-check"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.1.3", "pytest==8.3.4"]

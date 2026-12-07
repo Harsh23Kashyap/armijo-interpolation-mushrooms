@@ -1,0 +1,16 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/receipt_run.py (wraps the PROTOCOL.md Unrun command: environment/.venv/bin/python -W ignore::RuntimeWarning scripts/run_extension.py, inside prt.integrity.run_with_receipt)",
+ "started": "2026-12-02T04:14:05+0530",
+ "finished": "2026-12-02T04:14:19+0530",
+ "exit_code": 0,
+ "seconds_in_runner": 13.4,
+ "outputs": [
+  "results/extension/output.json",
+  "results/extension/progress.jsonl",
+  "results/extension/runner-record.json",
+  "results/receipts/extension-eval.json.gz"
+ ],
+ "receipts": 1,
+ "note": "The sealed runner wrote the first version of this file itself; that original is kept unchanged as results/extension/runner-record.json. This file adds command, start, finish and receipt count as the stage card requires."
+}

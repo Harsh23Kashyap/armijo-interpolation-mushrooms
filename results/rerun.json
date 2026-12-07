@@ -1,0 +1,102 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv (environment/.venv from uv.lock, numpy 2.1.3, CPython 3.13); no new build; PYTHONDONTWRITEBYTECODE=1, python -B, sys.dont_write_bytecode, __pycache__ removed before the run; the producer keeps no result cache, kernel and f* recomputed from the raw dataset",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 ./environment/.venv/bin/python -B -W ignore::RuntimeWarning ./scripts/rerun_clean.py"
+ ],
+ "rerun_outputs": [
+  "results/rerun/output.json",
+  "results/rerun/progress.jsonl"
+ ],
+ "methods_rerun": [
+  "SGD + Armijo",
+  "Adam"
+ ],
+ "arms_rerun": [
+  "lambda 0 (control)",
+  "lambda 1e-6"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "compared": [
+  "rows[0].D",
+  "rows[0].0.0.armijo_final",
+  "rows[0].0.0.adam_final",
+  "rows[0].0.0.gap_armijo",
+  "rows[0].0.0.gap_adam",
+  "rows[0].0.0.advantage_decades",
+  "rows[0].0.0.armijo_end_noise",
+  "rows[0].0.0.armijo_mean_step",
+  "rows[0].0.0.armijo_train_acc",
+  "rows[0].0.0.adam_train_acc",
+  "rows[0].1e-06.armijo_final",
+  "rows[0].1e-06.adam_final",
+  "rows[0].1e-06.gap_armijo",
+  "rows[0].1e-06.gap_adam",
+  "rows[0].1e-06.advantage_decades",
+  "rows[0].1e-06.armijo_end_noise",
+  "rows[0].1e-06.armijo_mean_step",
+  "rows[0].1e-06.armijo_train_acc",
+  "rows[0].1e-06.adam_train_acc",
+  "rows[1].D",
+  "rows[1].0.0.armijo_final",
+  "rows[1].0.0.adam_final",
+  "rows[1].0.0.gap_armijo",
+  "rows[1].0.0.gap_adam",
+  "rows[1].0.0.advantage_decades",
+  "rows[1].0.0.armijo_end_noise",
+  "rows[1].0.0.armijo_mean_step",
+  "rows[1].0.0.armijo_train_acc",
+  "rows[1].0.0.adam_train_acc",
+  "rows[1].1e-06.armijo_final",
+  "rows[1].1e-06.adam_final",
+  "rows[1].1e-06.gap_armijo",
+  "rows[1].1e-06.gap_adam",
+  "rows[1].1e-06.advantage_decades",
+  "rows[1].1e-06.armijo_end_noise",
+  "rows[1].1e-06.armijo_mean_step",
+  "rows[1].1e-06.armijo_train_acc",
+  "rows[1].1e-06.adam_train_acc",
+  "rows[2].D",
+  "rows[2].0.0.armijo_final",
+  "rows[2].0.0.adam_final",
+  "rows[2].0.0.gap_armijo",
+  "rows[2].0.0.gap_adam",
+  "rows[2].0.0.advantage_decades",
+  "rows[2].0.0.armijo_end_noise",
+  "rows[2].0.0.armijo_mean_step",
+  "rows[2].0.0.armijo_train_acc",
+  "rows[2].0.0.adam_train_acc",
+  "rows[2].1e-06.armijo_final",
+  "rows[2].1e-06.adam_final",
+  "rows[2].1e-06.gap_armijo",
+  "rows[2].1e-06.gap_adam",
+  "rows[2].1e-06.advantage_decades",
+  "rows[2].1e-06.armijo_end_noise",
+  "rows[2].1e-06.armijo_mean_step",
+  "rows[2].1e-06.armijo_train_acc",
+  "rows[2].1e-06.adam_train_acc",
+  "D_mean",
+  "D_sd",
+  "D_min",
+  "f_star.1e-06",
+  "seeds",
+  "solver.1e-06.iters"
+ ],
+ "excluded_fields": [
+  "progress t timestamps",
+  "run seconds"
+ ],
+ "tolerances": {
+  "rows[*].D, D_mean, D_sd, D_min": "absolute 0.01 decades (PROTOCOL.md Rerun tolerance)",
+  "per-run finals, gaps, A, noise, step, accuracy, f*": "relative 1e-06",
+  "seeds, solver iterations": "exact"
+ },
+ "max_abs_D_difference": 0.0,
+ "rerun_seconds": 13.8,
+ "matched": true,
+ "differences": []
+}

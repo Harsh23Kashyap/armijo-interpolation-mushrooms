@@ -1,0 +1,393 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/output.json": "2d544499476e642d4ba4795adf5881e071b661b6088825250f97b3986cb9e51e",
+  "results/extension/progress.jsonl": "e7c7b4e384d05efaf5a27b6f8c766a7ec48883830c2543f281aeeb580563899d",
+  "results/freeze.json": "a1bcb6b24db7d75fa1f077e00fc77e83e593eb4ba755c091c663460b298ca25d",
+  "results/receipts/extension-eval.json.gz": "2c55d424789f67342cf6075aebf08421e8ceccc2f596b7191f1de60b65572497",
+  "PROTOCOL.md": "8cff55d78a13f0b46ab6b1fb9f569c5b4663db1bc05d536ce36504f113f75385"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seeds field equals protocol cohort [0, 1, 2]",
+   "ok": true,
+   "detail": "[0, 1, 2]"
+  },
+  {
+   "name": "row seeds in protocol order",
+   "ok": true,
+   "detail": "[0, 1, 2]"
+  },
+  {
+   "name": "lambda list equals protocol arms",
+   "ok": true,
+   "detail": "[0.0, 1e-06]"
+  },
+  {
+   "name": "f*(0) is 0",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "f*(1e-6) solver converged (grad_sq <= 1e-8)",
+   "ok": true,
+   "detail": "grad_sq 2.509e-13, iters 22"
+  },
+  {
+   "name": "seed 0 lam 0.0: finite values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 lam 0.0: finals at or above f*",
+   "ok": true,
+   "detail": "gaps 1.6401e-05, 5.1226e-01"
+  },
+  {
+   "name": "seed 0 lam 0.0: gap_armijo = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 lam 0.0: gap_adam = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 lam 0.0: A recomputed",
+   "ok": true,
+   "detail": "4.494615"
+  },
+  {
+   "name": "seed 0 lam 0.0: armijo_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 0 lam 0.0: adam_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 0 lam 1e-06: finite values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 lam 1e-06: finals at or above f*",
+   "ok": true,
+   "detail": "gaps 5.8555e-02, 4.5916e-01"
+  },
+  {
+   "name": "seed 0 lam 1e-06: gap_armijo = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 lam 1e-06: gap_adam = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0 lam 1e-06: A recomputed",
+   "ok": true,
+   "detail": "0.894402"
+  },
+  {
+   "name": "seed 0 lam 1e-06: armijo_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 0 lam 1e-06: adam_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 0: D = A(0) - A(1e-6)",
+   "ok": true,
+   "detail": "3.600213"
+  },
+  {
+   "name": "seed 0: mechanism noise ratio >= 100",
+   "ok": true,
+   "detail": "6.230e+05"
+  },
+  {
+   "name": "seed 0: mean accepted step smaller at 1e-6",
+   "ok": true,
+   "detail": "5977 < 1.031e+05"
+  },
+  {
+   "name": "seed 1 lam 0.0: finite values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 lam 0.0: finals at or above f*",
+   "ok": true,
+   "detail": "gaps 1.6399e-05, 5.1220e-01"
+  },
+  {
+   "name": "seed 1 lam 0.0: gap_armijo = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 lam 0.0: gap_adam = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 lam 0.0: A recomputed",
+   "ok": true,
+   "detail": "4.494621"
+  },
+  {
+   "name": "seed 1 lam 0.0: armijo_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 1 lam 0.0: adam_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 1 lam 1e-06: finite values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 lam 1e-06: finals at or above f*",
+   "ok": true,
+   "detail": "gaps 5.7732e-02, 4.5911e-01"
+  },
+  {
+   "name": "seed 1 lam 1e-06: gap_armijo = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 lam 1e-06: gap_adam = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 lam 1e-06: A recomputed",
+   "ok": true,
+   "detail": "0.900499"
+  },
+  {
+   "name": "seed 1 lam 1e-06: armijo_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 1 lam 1e-06: adam_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 1: D = A(0) - A(1e-6)",
+   "ok": true,
+   "detail": "3.594122"
+  },
+  {
+   "name": "seed 1: mechanism noise ratio >= 100",
+   "ok": true,
+   "detail": "5.683e+05"
+  },
+  {
+   "name": "seed 1: mean accepted step smaller at 1e-6",
+   "ok": true,
+   "detail": "6018 < 1.031e+05"
+  },
+  {
+   "name": "seed 2 lam 0.0: finite values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 lam 0.0: finals at or above f*",
+   "ok": true,
+   "detail": "gaps 1.6401e-05, 5.1223e-01"
+  },
+  {
+   "name": "seed 2 lam 0.0: gap_armijo = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 lam 0.0: gap_adam = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 lam 0.0: A recomputed",
+   "ok": true,
+   "detail": "4.494606"
+  },
+  {
+   "name": "seed 2 lam 0.0: armijo_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 2 lam 0.0: adam_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 2 lam 1e-06: finite values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 lam 1e-06: finals at or above f*",
+   "ok": true,
+   "detail": "gaps 6.1207e-02, 4.5914e-01"
+  },
+  {
+   "name": "seed 2 lam 1e-06: gap_armijo = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 lam 1e-06: gap_adam = final - f*",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 lam 1e-06: A recomputed",
+   "ok": true,
+   "detail": "0.875143"
+  },
+  {
+   "name": "seed 2 lam 1e-06: armijo_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 2 lam 1e-06: adam_train_acc in [0, 1]",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "seed 2: D = A(0) - A(1e-6)",
+   "ok": true,
+   "detail": "3.619462"
+  },
+  {
+   "name": "seed 2: mechanism noise ratio >= 100",
+   "ok": true,
+   "detail": "5.361e+05"
+  },
+  {
+   "name": "seed 2: mean accepted step smaller at 1e-6",
+   "ok": true,
+   "detail": "5959 < 1.031e+05"
+  },
+  {
+   "name": "D_mean recomputed",
+   "ok": true,
+   "detail": "3.604599"
+  },
+  {
+   "name": "D_sd recomputed",
+   "ok": true,
+   "detail": "0.013228"
+  },
+  {
+   "name": "D_min recomputed",
+   "ok": true,
+   "detail": "3.594122"
+  },
+  {
+   "name": "progress rows count equals seed count",
+   "ok": true,
+   "detail": "3 of 3"
+  },
+  {
+   "name": "progress seeds and D match output rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal: sealed files match freeze.json",
+   "ok": true,
+   "detail": "8 of 8 match"
+  },
+  {
+   "name": "receipt: input hashes match files and seal",
+   "ok": true,
+   "detail": "4 of 4"
+  },
+  {
+   "name": "receipt: exit code 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt stdout summary equals output.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dataset sha256 matches protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dataset row count 8124",
+   "ok": true,
+   "detail": "8124"
+  },
+  {
+   "name": "unshuffled split 6499 train, 1625 test",
+   "ok": true,
+   "detail": "6499, 1625"
+  },
+  {
+   "name": "binary labels",
+   "ok": true,
+   "detail": "['1', '2']"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder seed rows",
+   "rejected": true
+  },
+  {
+   "name": "change one Adam final score by 1%",
+   "rejected": true
+  },
+  {
+   "name": "swap seed 2 for a development seed",
+   "rejected": true
+  },
+  {
+   "name": "flip lambda arm labels on seed 0",
+   "rejected": true
+  },
+  {
+   "name": "drop one seed",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 3.604598957136046,
+  "D_per_seed": {
+   "0": 3.600212619012797,
+   "1": 3.5941217943720636,
+   "2": 3.6194624580232784
+  },
+  "D_sd": 0.013227519804165951,
+  "D_min": 3.5941217943720636,
+  "seeds_meeting_target": "3 of 3",
+  "discordant_seeds": 0,
+  "decision": "supported"
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "paper": {
+    "title": "Painless Stochastic Gradient: Interpolation, Line-Search, and Convergence Rates",
+    "version": "arXiv 1905.09997v5",
+    "url": "https://arxiv.org/abs/1905.09997",
+    "pdf_sha256": "cf4f6043bba68a5505507983cef777012e2c254728173c8d87f35e826d0e6fc6"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Assumptions",
+    "3 Stochastic Gradient Descent for Convex Functions (3.1 Armijo line-search, 3.2 Convergence rates)",
+    "6 Practical Considerations (6.1 Using larger step-sizes, 6.2 Acceleration)",
+    "7.1 Experimental setup",
+    "7.2 Synthetic experiment",
+    "7.3 Binary classification with kernels",
+    "8 Conclusion",
+    "G Additional Experimental Details (G.2 Binary Classification using Kernel Methods)",
+    "H.2 Synthetic Experiment and Binary Classification with Kernels"
+  ],
+  "pages_total": 35,
+  "pages_read": 11,
+  "pages_skimmed": 24,
+  "pages_read_list": [1, 2, 3, 4, 6, 7, 8, 10, 29, 30, 31],
+  "figures_total": 13,
+  "figures_inspected": [
+    "Figure 1 (Algorithms 1 and 2, page 6, text)",
+    "Figure 2 (matrix factorization, page 8, rendered image)",
+    "Figure 3 (mushrooms and ijcnn kernel classification, page 8, rendered image)",
+    "Table 1 (kernel dataset details, page 30, text)"
+  ],
+  "code": {
+    "repo": "https://github.com/IssamLaradji/sls",
+    "commit": "19346532fc45956e025461bfad516796736a4ec0",
+    "license": "none (no LICENSE file; setup.py metadata says MIT)",
+    "files_read": [
+      {"path": "sls/sls.py", "lines": 145},
+      {"path": "sls/utils.py", "lines": 110},
+      {"path": "src/datasets.py", "lines": 285},
+      {"path": "exp_configs.py", "lines": 169},
+      {"path": "setup.py", "lines": 23}
+    ]
+  },
+  "excluded": [
+    {"path": "sections 4, 5 and proofs in appendices A to F", "reason": "non-convex and extra-gradient theory, not the reproduced result; skimmed"},
+    {"path": "section 7.4 and appendix G.3", "reason": "deep network experiments need GPU-scale compute; skimmed"},
+    {"path": "src/optimizers, src/models.py, trainval.py", "reason": "baseline optimizers and training harness outside the reproduced code path"}
+  ],
+  "open_questions": [
+    "Section 7.3 and Figure 3 say softmax loss, but the figure6 config in exp_configs.py uses logistic_loss. Which loss produced Figure 3?",
+    "src/datasets.py splits with shuffle=False and a TODO for a shuffled split. Appendix G.2 says an 80:20 split without saying whether it was shuffled.",
+    "The released Sls class defaults to reset_option=1 (multiply by gamma^(1/n_batches)); the paper's experiments say option 2 in Algorithm 2 with gamma=1.5. The numbering differs between paper and code, so the exact reset used for Figure 3 needs to be pinned from the config, not the defaults.",
+    "Figure 3 values are only readable from the plot; the paper gives no table of final training losses."
+  ]
+}
