@@ -142,7 +142,9 @@ function render(data: Data): void {
 
   const hero = el("section", { class: "hero", "aria-labelledby": "q" });
   const lead = el("div", { class: "hero-text" });
-  lead.append(el("h1", { id: "q" }, "Does the Armijo line search keep its lead over Adam once the model can no longer interpolate the data?"));
+  const questionDetails = el("details", { class: "study-question" });
+  questionDetails.append(el("summary", {}, "Read the full question"), el("p", {}, "Does the Armijo line search keep its lead over Adam once the model can no longer interpolate the data?"));
+  lead.append(el("h1", { id: "q" }, "Line search without interpolation"), questionDetails);
   lead.append(el("p", { class: "paper-line" }, "The paper showed that on an RBF-kernel logistic model of mushrooms, which fits every training point, SGD with a stochastic Armijo line search drives the training loss down by several decades with no step-size tuning, while Adam at its default step stalls."));
   const finding = el("p", { class: "finding" });
   finding.append(el("span", { class: "label" }, "Our finding  "), claim(data, "C1"));
