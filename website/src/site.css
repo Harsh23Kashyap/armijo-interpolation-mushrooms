@@ -96,3 +96,5 @@ details p { margin-top: 0.75rem; }
 .footer { padding-top: 2rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--sec); font-size: 0.875rem; }
 @media (min-width: 40rem) { p, li, dd { hyphens: manual; } }
 .kicker { text-wrap: balance; }
+
+h1 { overflow-wrap: anywhere; }

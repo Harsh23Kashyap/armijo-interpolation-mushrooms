@@ -175,8 +175,8 @@ function render(data: Data): void {
   app.append(halves);
 
   const bench = el("section", { id: "bench", class: "bench", "aria-labelledby": "bench-h", tabindex: "-1" });
-  bench.append(el("h2", { id: "bench-h" }, "Seed bench: evaluation seeds at lambda 0 and lambda 1e-6"));
-  bench.append(el("p", {}, "Pick a seed to read its numbers, pick a second seed to compare, then export a seed sheet. The checker in tools/check_export.py accepts a sheet only if every value and evidence path matches the site data."));
+  bench.append(el("h2", { id: "bench-h" }, "Compare runs at lambda 0 and lambda 1e-6"));
+  bench.append(el("p", {}, "Choose two training runs to compare their saved losses. Download the pair to check the values and source paths against the study data."));
   const grid = el("div", { class: "bench-grid" });
   const list = el("div", { class: "seed-list", role: "group", "aria-label": "Evaluation seed" });
   const sheet = el("div", { class: "sheet", id: "sheet", "aria-live": "polite" });
