@@ -1,5 +1,7 @@
 # Interpolation and the SGD + Armijo advantage on mushrooms
 
+[Study website](https://harsh23kashyap.github.io/armijo-interpolation-mushrooms/)
+
 A study built on "Painless Stochastic Gradient: Interpolation, Line-Search, and Convergence Rates" (Vaswani, Mishkin, Laradji, Schmidt, Gidel, Lacoste-Julien, NeurIPS 2019, https://arxiv.org/abs/1905.09997). The paper shows that SGD with a stochastic Armijo line search drives the training loss far below default Adam on an RBF-kernel model of the mushrooms data, which the model can fit exactly (interpolation).
 
 ## Question
