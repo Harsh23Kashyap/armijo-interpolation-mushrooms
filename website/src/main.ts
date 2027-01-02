@@ -47,6 +47,7 @@ function decadeRule(label: string, logArmijo: number, logAdam: number, span: str
     svg.append(svgEl("line", { x1: x(d), x2: x(d), y1: 40, y2: 56, class: "rule-major" }));
     const t = svgEl("text", { x: x(d), y: 74, class: "rule-num", "text-anchor": "middle" });
     t.textContent = d === 0 ? "1" : `1e${d}`;
+    if (d === -6 || d === -3 || d === 0) t.classList.add("phone-major");
     svg.append(t);
   }
   // Backtrack ticks: spacing and length shrink by the line search's factor 0.9, starting at the accepted cursor.
@@ -73,8 +74,10 @@ function ruleCard(seed: Seed): HTMLElement {
   card.append(cap);
   card.append(el("p", { class: "rule-title" }, "lambda 0, interpolating control"));
   card.append(decadeRule("lambda 0", seed.raw.log_gap_armijo_0, seed.raw.log_gap_adam_0, seed.shown.adv_0));
+  card.append(el("p", { class: "phone-rule-values" }, `SGD + Armijo: ${seed.shown.gap_armijo_0}. Adam: ${seed.shown.gap_adam_0}. Gap: ${seed.shown.adv_0} decades.`));
   card.append(el("p", { class: "rule-title" }, "lambda 1e-6, interpolation broken"));
   card.append(decadeRule("lambda 1e-6", seed.raw.log_gap_armijo_1, seed.raw.log_gap_adam_1, seed.shown.adv_1));
+  card.append(el("p", { class: "phone-rule-values" }, `SGD + Armijo: ${seed.shown.gap_armijo_1}. Adam: ${seed.shown.gap_adam_1}. Gap: ${seed.shown.adv_1} decades.`));
   const legend = el("p", { class: "legend" });
   legend.append(el("span", { class: "key key-armijo", "aria-hidden": "true" }), " SGD + Armijo  ", el("span", { class: "key key-adam", "aria-hidden": "true" }), " Adam, default step. Axis: training loss minus f*, log10. The dashed span is the advantage A in decades.");
   card.append(legend);
@@ -127,7 +130,19 @@ function dChart(data: Data, selected: string): HTMLElement {
     svg.append(svgEl("circle", { cx: x(s.raw.D), cy: y, r: 5, class: s.shown.seed === selected ? "dot dot-on" : "dot" }));
   });
   region.append(svg);
-  wrap.append(region);
+  const phone = el("dl", { class: "phone-d-chart", "aria-label": "Difference by seed, in decades" });
+  phone.style.setProperty("--target", `${data.target_decades / 5 * 100}%`);
+  for (const seed of data.seeds) {
+    const row = el("div");
+    row.classList.toggle("selected", seed.shown.seed === selected);
+    const track = el("span", { class: "phone-d-track", "aria-hidden": "true" });
+    const bar = el("i");
+    bar.style.width = `${seed.raw.D / 5 * 100}%`;
+    track.append(bar);
+    row.append(el("dt", {}, `Seed ${seed.shown.seed}`), el("dd", {}, seed.shown.D), track);
+    phone.append(row);
+  }
+  wrap.append(region, phone);
   return wrap;
 }
 

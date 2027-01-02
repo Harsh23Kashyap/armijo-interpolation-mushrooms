@@ -98,3 +98,24 @@ details p { margin-top: 0.75rem; }
 .kicker { text-wrap: balance; }
 
 h1 { overflow-wrap: anywhere; }
+
+.phone-rule-values { display: none; }
+@media (max-width: 600px) {
+  .rule .rule-num:not(.phone-major), .rule .rule-span-label { display: none; }
+  .rule .phone-major { font-size: 23px; }
+  .rule .phone-major:first-of-type { text-anchor: start; transform: translateX(-15px); }
+  .rule .phone-major:last-of-type { text-anchor: end; transform: translateX(12px); }
+  .phone-rule-values { display: block; font-size: 1rem; line-height: 1.5; margin: .25rem 0 .8rem; }
+}
+
+.phone-d-chart { display: none; }
+@media (max-width: 600px) {
+  .d-chart > .scroll-region { display: none; }
+  .phone-d-chart { display: grid; gap: .55rem; font-size: 1rem; margin: 1rem 0 0; }
+  .phone-d-chart > div { display: grid; grid-template-columns: 1fr auto; gap: .25rem .75rem; padding: .25rem; }
+  .phone-d-chart > div.selected { outline: 1px solid currentColor; }
+  .phone-d-chart dd { margin: 0; font-weight: 700; }
+  .phone-d-track { grid-column: 1 / -1; height: .5rem; position: relative; background: var(--line); }
+  .phone-d-track i { display: block; background: var(--sec); height: 100%; }
+  .phone-d-track::after { content: ""; position: absolute; inset-block: -.1rem; left: var(--target); border-inline-start: 2px dashed currentColor; }
+}
